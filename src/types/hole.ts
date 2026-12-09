@@ -1,0 +1,4 @@
+export type HoleDataSource='gps_measurement'|'operator'|'openstreetmap'|'user_input'|'udisc'|'prototype';
+export interface GeoPoint{lat:number;lng:number}
+export interface Hole{id:string;course_id:string;hole_number:number;par?:number|null;distance_m?:number|null;tee:GeoPoint|null;basket:GeoPoint|null;fairway:GeoPoint[]|null;data_source:HoleDataSource;source_url?:string|null;source_accuracy_m?:number|null;notes?:string|null}
+export const MOCK_HOLE_1:Omit<Hole,'id'>={course_id:'skippervik-frisbeegolfbane',hole_number:1,par:3,distance_m:85,tee:{lat:59.626289193306,lng:5.186184823517},basket:{lat:59.62705,lng:5.1875},fairway:[{lat:59.626289193306,lng:5.186184823517},{lat:59.6266,lng:5.1868},{lat:59.62705,lng:5.1875}],data_source:'operator',source_url:'https://www.pdga.com/course/skippervik',notes:'Bahn 1 Skippervik - Tee/Korb/Fairway getrennt'}
