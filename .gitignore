@@ -7,3 +7,15 @@ dist/
 
 *.tsbuildinfo
 *.bak
+
+# build / deps
+node_modules/
+dist/
+
+# env
+.env
+.env.local
+
+# caches & backups
+*.tsbuildinfo
+*.bak
